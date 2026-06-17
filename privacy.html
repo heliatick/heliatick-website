@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Heliatick privacy policy — how we handle data on our website and products." />
+  <title>Privacy Policy — Heliatick</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">H</span>
+        <span>Heliatick</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy policy</h1>
+        <p class="lead">Last updated: June 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <p>
+          Heliatick ("we", "us") operates heliatick.com and builds software products including
+          RentTick and retail management applications. This policy describes how we collect and
+          use information when you visit our website or contact us.
+        </p>
+
+        <h2>Information we collect</h2>
+        <p><strong>Contact form.</strong> When you submit our contact form, we receive your name,
+          email, optional phone number, topic, and message. This is delivered to our business
+          email via FormSubmit.co and stored in our Zoho Mail inbox.</p>
+        <p><strong>Website usage.</strong> Our static site does not use advertising trackers.
+          Your hosting provider (e.g. Cloudflare) may log standard request metadata such as IP
+          address and browser type for security and performance.</p>
+        <p><strong>Product applications.</strong> Our SaaS products (RentTick, retail suite)
+          collect account and business data needed to run those services. Each product has its
+          own privacy notice for end users and app store listings.</p>
+
+        <h2>How we use information</h2>
+        <ul>
+          <li>Respond to enquiries and provide customer support</li>
+          <li>Operate, secure, and improve our website and products</li>
+          <li>Comply with legal obligations</li>
+        </ul>
+
+        <h2>Sharing</h2>
+        <p>
+          We do not sell your personal information. We use service providers (hosting, email,
+          form delivery) only as needed to operate our business. We may disclose information if
+          required by law.
+        </p>
+
+        <h2>Retention</h2>
+        <p>
+          Contact messages are kept as long as needed to handle your request and for ordinary
+          business records. You may ask us to delete correspondence that is no longer required.
+        </p>
+
+        <h2>Security</h2>
+        <p>
+          We use HTTPS for our website and rely on reputable providers for email and hosting.
+          No method of transmission over the internet is 100% secure.
+        </p>
+
+        <h2>Your rights</h2>
+        <p>
+          You may request access, correction, or deletion of personal data you provided to us
+          via the contact form or product accounts, subject to applicable law.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Privacy questions: <a id="contact-email-link" href="mailto:contact@heliatick.com">contact@heliatick.com</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="y"></span> Heliatick. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="js/config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.HELIATICK_CONFIG || {};
+      if (cfg.contactEmail) {
+        var link = document.getElementById("contact-email-link");
+        if (link) { link.href = "mailto:" + cfg.contactEmail; link.textContent = cfg.contactEmail; }
+      }
+    })();
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

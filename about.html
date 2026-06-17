@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="About Heliatick — IT company building RentTick and retail management software." />
+  <title>About — Heliatick</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">H</span>
+        <span>Heliatick</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">About us</span>
+        <h1>Heliatick</h1>
+        <p class="lead">
+          We are a software product company focused on practical tools for Indian businesses —
+          hospitality operators and retail shop owners who need reliable billing, stock, and
+          guest management without enterprise complexity.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>What we believe</h2>
+        <p>
+          Software should match how your team actually works: fast billing at the counter,
+          accurate stock on the shelf, clear accounts for credit customers, and simple PG
+          operations from check-in to rent collection. We build for that reality — web for
+          back office, mobile for the floor.
+        </p>
+
+        <h2>Our products</h2>
+        <p>
+          <strong>RentTick</strong> (renttick.com) is our PG and hostel management platform,
+          used by thousands of users to manage guests, rooms, beds, and payments.
+        </p>
+        <p>
+          Our <strong>retail shop suite</strong> powers billing, inventory, vendor purchases,
+          EMI accounts, and staff mobile apps for stores — again serving thousands of end
+          customers through the businesses that run on our stack.
+        </p>
+
+        <h2>Services</h2>
+        <p>Beyond our own products, Heliatick helps clients with:</p>
+        <ul>
+          <li>Custom web applications and REST APIs (Python / React and related stacks)</li>
+          <li>Android mobile apps for field and floor staff</li>
+          <li>Deployment, hosting, backups, and ongoing maintenance</li>
+          <li>Integrations — payments, messaging, barcode scanners, and reporting</li>
+        </ul>
+
+        <h2>Technology</h2>
+        <p>
+          We use modern, proven stacks: React and React Native on the front end, FastAPI and
+          relational databases on the back end, with secure authentication, role-based access,
+          and cloud-friendly deployment. Details vary by product, but the goal is always the
+          same: stable software you can run your business on.
+        </p>
+
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Get in touch</a>
+          <a class="btn btn-secondary" href="products.html">View products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>© <span id="y"></span> Heliatick. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
